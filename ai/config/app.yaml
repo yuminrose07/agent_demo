@@ -1,0 +1,12 @@
+# ASSUMPTION: 路径相对于项目根（运行 `python -m src.main` 时的 cwd）
+db_path: data/memory.db
+# OpenAI 兼容接口：Kimi / Moonshot 等填 base_url + 密钥仍用 OPENAI_API_KEY（或厂商文档中的 env 名，自行 .env 对齐）
+llm_provider: openai_compat
+openai_base_url: https://api.moonshot.cn/v1
+model: kimi-k2.5
+stream: true
+recent_messages_limit: 10
+retrieval_limit: 5
+inject_memory_fragments_min: 2
+inject_memory_fragments_max: 3
+memories_command_limit: 20

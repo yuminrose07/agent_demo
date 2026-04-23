@@ -1,0 +1,4 @@
+id: stub
+name: Stub
+system_prompt: "你是用于测试的极简人格，回答尽量简短。"
+traits: []
